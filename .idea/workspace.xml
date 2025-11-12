@@ -51,7 +51,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+    "settings.editor.selected.configurable": "vcs.Git"
   },
   "keyToStringList": {
     "GitStage.ChangesTree.GroupingKeys": [
@@ -155,7 +155,23 @@
       <option name="project" value="LOCAL" />
       <updated>1762970404985</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Green - rating 10 returns acceptable">
+      <option name="closed" value="true" />
+      <created>1762970670288</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1762970670288</updated>
+    </task>
+    <task id="LOCAL-00009" summary="red - test rating 8 returns unsuccessful">
+      <option name="closed" value="true" />
+      <created>1762970799546</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1762970799546</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -166,7 +182,9 @@
     <MESSAGE value="def test_rate_note_is_callable():&#10;    rate_note(9)&#10;&#10;&#10;def test_rate_9_returns_unsuccessful():&#10;    assert rate_note(9) == &quot;unsuccessful&quot;" />
     <MESSAGE value="Blue - refactoring" />
     <MESSAGE value="Red - test rating 10 returns acceptable" />
-    <option name="LAST_COMMIT_MESSAGE" value="Red - test rating 10 returns acceptable" />
+    <MESSAGE value="Green - rating 10 returns acceptable" />
+    <MESSAGE value="red - test rating 8 returns unsuccessful" />
+    <option name="LAST_COMMIT_MESSAGE" value="red - test rating 8 returns unsuccessful" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
