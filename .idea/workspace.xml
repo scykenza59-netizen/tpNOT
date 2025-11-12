@@ -123,14 +123,23 @@
       <option name="project" value="LOCAL" />
       <updated>1762969043548</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="RED - test rating(9) returns unsuccessful">
+      <option name="closed" value="true" />
+      <created>1762969466323</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1762969466323</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Red - test rate note is callable" />
     <MESSAGE value="Green - rate note is callable" />
     <MESSAGE value="Blue - Refactor" />
-    <option name="LAST_COMMIT_MESSAGE" value="Blue - Refactor" />
+    <MESSAGE value="RED - test rating(9) returns unsuccessful" />
+    <option name="LAST_COMMIT_MESSAGE" value="RED - test rating(9) returns unsuccessful" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
